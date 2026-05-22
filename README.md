@@ -26,6 +26,6 @@ When the program prompts you to `Compare original:` you need to enter the full e
 
 And when the program prompts you to `To which:` you need to enter the full exact path of the **language file that you're working on.** In an example case this would be just your own language file, for example in my case it'd be `tr_tr.json`.
 
-After inputting both, if done correctly, it should list duplicate keys in both files, and then which keys should be added or removed in your own language file.
+After inputting both, if done correctly, it should list duplicate keys in both files, and then which keys should be added or removed in your own language file. If it says nothing, then your language file is very much good to go!
 
 Finally, the program will tell you `You may press ENTER to quit this application.`, which you may press ENTER which will end the program, or press Alt+F4 to do that too, or press the X on the top right of the window bar, or the red circle, or whatever your OS has for closing an application. I'm not your parent, do whatever you want.
