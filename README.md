@@ -18,6 +18,10 @@ Or alternatively run `dotnet run` to both build and run (or skip building if alr
 
 ## How to use?
 
+After you've downloaded your program, execute the program. This can be done from a terminal as this is a console application.
+
+On Windows, this is done by just double-clicking the .exe file. On Linux, you can do this by going into your terminal, navigating to where the binary is located, but before doing that, probably assign this file as an **Executable** file so that your OS can actually recognize this as an executable binary file, and finally just run `QuickCompare` on your terminal while in that location where the binary is found. On Mac... idk, i never used a mac
+
 When the program prompts you to `Compare original:` you need to enter the full exact path of the **original language file** that got updated by whoever is the developer of whatever project it originates from. In an example case this would be `en_us.json`.
 
 And when the program prompts you to `To which:` you need to enter the full exact path of the **language file that you're working on.** In an example case this would be just your own language file, for example in my case it'd be `tr_tr.json`.
